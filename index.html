@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>जन सहायता MP</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#f4f7f5;
+  color:#222;
+}
+
+header{
+  background:#126b3a;
+  color:white;
+  padding:25px 15px;
+  text-align:center;
+}
+
+header h1{
+  font-size:28px;
+  margin-bottom:8px;
+}
+
+header p{
+  font-size:15px;
+}
+
+.search{
+  padding:18px 15px;
+  text-align:center;
+  background:white;
+}
+
+.search input{
+  width:100%;
+  max-width:600px;
+  padding:14px;
+  border:1px solid #ccc;
+  border-radius:12px;
+  font-size:16px;
+  outline:none;
+}
+
+.container{
+  width:92%;
+  max-width:1000px;
+  margin:20px auto;
+}
+
+.title{
+  margin-bottom:15px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 3px 12px rgba(0,0,0,.08);
+}
+
+.card h3{
+  color:#126b3a;
+  margin-bottom:10px;
+}
+
+.card p{
+  font-size:14px;
+  line-height:1.5;
+  margin-bottom:15px;
+}
+
+.btn{
+  display:inline-block;
+  background:#126b3a;
+  color:white;
+  padding:10px 14px;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.whatsapp{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  background:#25D366;
+  color:white;
+  padding:14px 18px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 3px 10px rgba(0,0,0,.25);
+}
+
+.notice{
+  margin-top:25px;
+  padding:15px;
+  background:#fff3cd;
+  border-radius:10px;
+  line-height:1.5;
+}
+
+footer{
+  margin-top:35px;
+  padding:20px;
+  background:#222;
+  color:white;
+  text-align:center;
+  font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>जन सहायता MP 🇮🇳</h1>
+  <p>सरकारी योजनाओं और जरूरी सेवाओं की आसान जानकारी</p>
+</header>
+
+<div class="search">
+  <input
+    id="searchBox"
+    type="text"
+    placeholder="🔎 योजना या सेवा खोजें..."
+    onkeyup="searchServices()">
+</div>
+
+<div class="container">
+
+<h2 class="title">📋 10 जरूरी सेवाएँ</h2>
+
+<div class="cards" id="serviceList">
+
+<div class="card">
+<h3>🩺 आयुष्मान कार्ड</h3>
+<p>आयुष्मान कार्ड से जुड़ी जानकारी और official portal।</p>
+<a class="btn" href="https://beneficiary.nha.gov.in/" target="_blank">Official Website</a>
+</div>
+
+<div class="card">
+<h3>🌾 PM किसान</h3>
+<p>PM-KISAN की जानकारी, registration और status देखें।</p>
+<a class="btn" href="https://pmkisan.gov.in/" target="_blank">Official Website</a>
+</div>
+
+<div class="card">
+<h3>📄 मूल निवासी प्रमाण पत्र</h3>
+<p>मध्य प्रदेश में प्रमाण पत्र सेवाओं की जानकारी।</p>
+<a class="btn" href="https://mpedistrict.gov.in/" target="_blank">MP e-District</a>
+</div>
+
+<div class="card">
+<h3>💰 आय प्रमाण पत्र</h3>
+<p>आय प्रमाण पत्र से जुड़ी आवेदन जानकारी।</p>
+<a class="btn" href="https://mpedistrict.gov.in/" target="_blank">MP e-District</a>
+</div>
+
+<div class="card">
+<h3>🪪 जाति प्रमाण पत्र</h3>
+<p>जाति प्रमाण पत्र के लिए MP की online service जानकारी।</p>
+<a class="btn" href="https://mpedistrict.gov.in/" target="_blank">MP e-District</a>
+</div>
+
+<div class="card">
+<h3>👨‍👩‍👧 समग्र परिवार ID</h3>
+<p>समग्र से संबंधित सेवाओं और जानकारी के लिए official portal।</p>
+<a class="btn" href="https://samagra.gov.in/" target="_blank">Official Website</a>
+</div>
+
+<div class="card">
+<h3>🎓 छात्रवृत्ति</h3>
+<p>विद्यार्थियों के लिए scholarship information और portal।</p>
+<a class="btn" href="https://scholarships.gov.in/" target="_blank">Scholarship Portal</a>
+</div>
+
+<div class="card">
+<h3>💼 सरकारी नौकरी</h3>
+<p>सरकारी भर्ती की जानकारी हमेशा official notification से verify करें।</p>
+<a class="btn" href="https://www.ncs.gov.in/" target="_blank">NCS Website</a>
+</div>
+
+<div class="card">
+<h3>🏦 बैंकिंग सहायता</h3>
+<p>बैंकिंग सेवाओं के लिए अपने बैंक की official website/app का उपयोग करें।</p>
+<a class="btn" href="https://www.rbi.org.in/" target="_blank">RBI Website</a>
+</div>
+
+<div class="card">
+<h3>🌐 सरकारी सेवाएँ</h3>
+<p>भारत सरकार की विभिन्न online services की जानकारी।</p>
+<a class="btn" href="https://www.india.gov.in/" target="_blank">India.gov.in</a>
+</div>
+
+<div class="notice">
+<b>⚠️ जरूरी सूचना:</b><br>
+यह एक निजी जानकारी वाली वेबसाइट है। यह किसी सरकारी विभाग की official website नहीं है।
+किसी भी आवेदन से पहले संबंधित सरकारी website पर जानकारी verify करें।
+</div>
+
+</div>
+
+</div>
+
+<!-- अपना WhatsApp नंबर यहाँ डालें -->
+<a class="whatsapp"
+href="https://wa.me/91XXXXXXXXXX?text=Namaste%2C%20mujhe%20sarkari%20seva%20ki%20jankari%20chahiye."
+target="_blank">
+💬 WhatsApp सहायता
+</a>
+
+<footer>
+© 2026 जन सहायता MP<br>
+सिर्फ जानकारी और सहायता के उद्देश्य से
+</footer>
+
+<script>
+function searchServices(){
+
+  let input =
+    document.getElementById("searchBox")
+    .value.toLowerCase();
+
+  let cards =
+    document.querySelectorAll(".card");
+
+  cards.forEach(function(card){
+
+    let text =
+      card.innerText.toLowerCase();
+
+    if(text.includes(input)){
+      card.style.display="block";
+    }else{
+      card.style.display="none";
+    }
+
+  });
+}
+</script>
+
+</body>
+  </html>
